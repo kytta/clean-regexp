@@ -15,6 +15,7 @@
   "scripts": {
     "test": "xo && uvu"
   },
+  "type": "module",
   "files": [
     "index.js",
     "lib"

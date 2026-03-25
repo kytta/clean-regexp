@@ -1,7 +1,6 @@
-'use strict';
-const {test} = require('uvu');
-const assert = require('uvu/assert');
-const m = require('./index.js');
+import {test} from 'uvu';
+import * as assert from 'uvu/assert'; // eslint-disable-line node/file-extension-in-import
+import m from './index.js';
 
 const testRegex = (regex, flags, expected) => {
 	if (!expected) {
