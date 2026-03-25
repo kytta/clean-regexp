@@ -1,4 +1,4 @@
-# clean-regexp ![CI](https://github.com/SamVerschueren/clean-regexp/workflows/CI/badge.svg)
+# clean-regexp ![CI](https://github.com/kytta/clean-regexp/workflows/CI/badge.svg)
 
 > Clean up regular expressions
 
@@ -6,7 +6,7 @@
 ## Install
 
 ```
-$ npm install clean-regexp
+$ npm install @kytta/clean-regexp
 ```
 
 
@@ -64,4 +64,5 @@ Flags of the regular expression.
 
 ## License
 
-MIT © [Sam Verschueren](https://github.com/SamVerschueren)
+MIT © [Sam Verschueren](https://github.com/SamVerschueren)\
+MIT © [Nikita Karamov](https://www.kytta.dev)
